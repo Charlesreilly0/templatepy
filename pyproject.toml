@@ -44,6 +44,7 @@ select = [
     "A",    # flake8-builtins
     "C4",   # flake8-comprehensions
     "SIM",  # flake8-simplify
+    "S",    # flake8-bandit
     "RUF",  # ruff-specific rules
 ]
 ignore = [
@@ -57,7 +58,7 @@ ignore = [
 convention = "google"
 
 [tool.ruff.lint.per-file-ignores]
-"tests/*" = ["D", "ANN"]
+"tests/*" = ["D", "ANN", "S101"]
 
 [tool.ruff.format]
 quote-style = "double"
