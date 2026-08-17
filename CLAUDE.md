@@ -1,7 +1,6 @@
 # Commit standards
 
 - Single line commit messages only, prefixed with a type (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`). Use `!` for breaking changes, e.g. `feat!:`.
-- Each commit must touch fewer than 10 files.
 
 # Code style and simplicity
 
