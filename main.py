@@ -1,4 +1,8 @@
-def main():
+"""Entry point for miniproject."""
+
+
+def main() -> None:
+    """Print a greeting."""
     print("Hello from miniproject!")
 
 
