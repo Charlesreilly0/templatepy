@@ -1,9 +1,6 @@
-"""Entry point for miniproject."""
-
-
 def main() -> None:
     """Print a greeting."""
-    print("Hello from miniproject!")
+    print("Hello from templatepy!")
 
 
 if __name__ == "__main__":

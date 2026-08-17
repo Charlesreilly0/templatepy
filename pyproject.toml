@@ -1,16 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
-name = "miniproject"
+name = "templatepy"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
 
+[project.scripts]
+templatepy = "templatepy.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/templatepy"]
+
 [dependency-groups]
 dev = [
     "pre-commit>=4.0",
     "pytest>=8.3",
     "ruff>=0.9",
+    "testcontainers>=4.8",
     "ty>=0.0.72",
 ]
 
@@ -36,6 +47,8 @@ select = [
     "RUF",  # ruff-specific rules
 ]
 ignore = [
+    "D100",  # missing-docstring-in-public-module (no top-of-file docstrings)
+    "D104",  # missing-docstring-in-public-package (no top-of-file docstrings)
     "D203",  # one-blank-line-before-class (conflicts with D211)
     "D213",  # multi-line-summary-second-line (conflicts with D212)
 ]
