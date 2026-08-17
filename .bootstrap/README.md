@@ -11,7 +11,7 @@ imports) to a name of your choosing:
 uv run python .bootstrap/rename_project.py my_new_project
 ```
 
-or 
+or
 
 ```sh
 make rename name=my_new_project
